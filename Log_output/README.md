@@ -1,3 +1,4 @@
 ## Log output app
 
-Deploy with `kubectl apply -a manifests`
+1.Built using the Python 
+2.Deploy with `kubectl apply -a manifests`
