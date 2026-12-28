@@ -2,6 +2,11 @@
 
 ## Exercises
 
+Unless otherwise stated, all exercises use RHEL-10 and Python as the test system and programming language respectively.
+
+### Chapter 1
+As this is an explanatory chapter, there are no exercises.
+
 ### Chapter 2
 
 - [2.1.](https://github.com/TenriEx/KubernetesSubmissions/tree/main/Log_output)
