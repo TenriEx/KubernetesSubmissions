@@ -4,7 +4,7 @@ Test OS: RHEL-10 (Linux)
 Programming Language: Python  
 
 
-Follow these steps to perform the test:
+The program was tested using the following steps:
 
 1. Built using the Python  
 
