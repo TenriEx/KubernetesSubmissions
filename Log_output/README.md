@@ -10,7 +10,7 @@ The program was tested using the following steps:
 
 2. k3d cluster start  
 
-3. docker build -t log_output:v1 "https://github.com/TenriEx/KubernetesSubmissions.git#main:log_output"  
+3. docker build -t log_output:v1 "https://github.com/TenriEx/KubernetesSubmissions.git#main:Log_output"  
 
 4. kubectl create deployment log_output --image=log_output:v1  
 
