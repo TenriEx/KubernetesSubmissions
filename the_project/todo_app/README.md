@@ -16,9 +16,9 @@ The program was tested using the following steps:
 
 5. docker build -t todo_app:v1 "https://github.com/TenriEx/KubernetesSubmissions.git#main:the_project/todo_app"  
 
-6. kubectl create deployment todo-app --image=todo_app:v1  
+6. k3d image import todo_app:v1 -c todo_app
 
-7. k3d image import todo_app:v1 -c todo_app  
+7. kubectl create deployment todo-app --image=todo_app:v1  
 
 8. kubectl get pods  
 
