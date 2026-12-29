@@ -16,7 +16,7 @@ The program was tested using the following steps:
 
 5. docker build -t log_output:v1 "https://github.com/TenriEx/KubernetesSubmissions.git#main:Log_output"  
 
-6. kubectl create deployment log_output --image=log_output:v1  
+6. kubectl create deployment log-output --image=log_output:v1  
 
 7. k3d image import log_output:v1 -c log_output  
 
