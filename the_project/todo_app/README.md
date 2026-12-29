@@ -22,6 +22,6 @@ The program was tested using the following steps:
 
 8. kubectl get pods  
 
-9. kubectl logs -f  <pods-name>  
+9. kubectl logs -f  `<pods-name>`  
 
 10. k3d cluster stop
