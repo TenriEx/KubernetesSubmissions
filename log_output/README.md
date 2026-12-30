@@ -14,7 +14,7 @@ The program was tested using the following steps:
 
 4. k3d cluster start  
 
-5. docker build -t log_output:v1 "https://github.com/TenriEx/KubernetesSubmissions.git#main:Log_output"  
+5. docker build -t log_output:v1 "https://github.com/TenriEx/KubernetesSubmissions.git#main:log_output"  
 
 6. k3d image import log_output:v1 -c log_output
 
