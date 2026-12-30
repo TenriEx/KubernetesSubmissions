@@ -1,4 +1,4 @@
-## Todo app
+## Todo v2.0 app
 
 Test OS: RHEL-10 (Linux)  
 Programming Language: Python  
@@ -8,17 +8,17 @@ The program was tested using the following steps:
 
 1. Built using the Python  
 
-2. k3d cluster create todo_app -a 2
+2. k3d cluster create todo_app_v2.0 -a 2
 
 3. k3d cluster list 
 
 4. k3d cluster start  
 
-5. docker build -t todo_app:v1 "https://github.com/TenriEx/KubernetesSubmissions.git#main:the_project/todo_app"  
+5. docker build -t todo_app:v2 "https://github.com/TenriEx/KubernetesSubmissions.git#main:the_project/todo_app_v2.0"  
 
-6. k3d image import todo_app:v1 -c todo_app
+6. k3d image import todo_app:v2 -c todo_app_v2.0
 
-7. kubectl create deployment todo-app --image=todo_app:v1  
+7. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/the_project/todo_app_v2.0/manifests/deployment.yaml 
 
 8. kubectl get pods  
 
