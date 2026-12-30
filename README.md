@@ -12,5 +12,5 @@ As this is an explanatory chapter, there are no exercises.
 - [1.1.](https://github.com/TenriEx/KubernetesSubmissions/tree/1.1/Log_output)
 - [1.2.](https://github.com/TenriEx/KubernetesSubmissions/tree/1.2/the_project/todo_app)
 - [1.3.](https://github.com/TenriEx/KubernetesSubmissions/tree/1.3/log_output_v2.0)
-- [1.4.](https://github.com/TenriEx/KubernetesSubmissions/tree/1.4/the_project)
+- [1.4.](https://github.com/TenriEx/KubernetesSubmissions/tree/1.4/the_project/todo_app_v2.0)
 - [1.5.](https://github.com/TenriEx/docker-test/tree/1.5)
