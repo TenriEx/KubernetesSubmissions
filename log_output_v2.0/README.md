@@ -1,4 +1,4 @@
-## Log output app
+## Log output v2.0 app
 
 Test OS: RHEL-10 (Linux)  
 Programming Language: Python  
@@ -18,7 +18,7 @@ The program was tested using the following steps:
 
 6. k3d image import log_output:v2 -c log_output_v2
 
-7. kubectl create deployment log-output --image=log_output:v2  
+7. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/log_output_v2.0/manifests/deployment.yaml
 
 8. kubectl get pods  
 
