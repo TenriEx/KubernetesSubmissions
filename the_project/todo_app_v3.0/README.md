@@ -11,7 +11,7 @@ The program was tested using the following steps:
 Linux-side Operations:
 
 1. Built using the Python  
-
+```text
 2. k3d cluster create todo_app_v3.0 -a 2
 
 3. k3d cluster list 
@@ -26,14 +26,14 @@ Linux-side Operations:
 
 8. kubectl get pods  
 
-9. kubectl logs -f  `<pods-name>`  
+9. kubectl logs -f <pods-name> 
 
-10. kubectl port-forward `<pods-name>` 3003:3000
-
+10. kubectl port-forward <pods-name> 3003:3000
+```
 -------------------------------------------------------------
 Windows-side Operations:
 ```text
-11. ssh -N -L 3003:127.0.0.1:3003 `<username>`@`<server-ip>`   # Establish an SSH tunnel to forward local port 3003 to port 3003 on the remote server.
+11. ssh -N -L 3003:127.0.0.1:3003 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 3003 to port 3003 on the remote server.
 
 12. http://localhost:3003                                      # Access via a browser.
 ```
