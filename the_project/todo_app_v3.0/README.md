@@ -38,5 +38,6 @@ Windows-side Operations:
 12. http://localhost:3003                                      # Access via a browser.
 ```
 -------------------------------------------------------------
-
+```text
 13. k3d cluster stop
+```
