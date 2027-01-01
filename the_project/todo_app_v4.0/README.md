@@ -32,16 +32,15 @@ Linux-side Operations:
 
 11. kubectl logs -f <pods-name> 
 
-12. kubectl port-forward <pods-name> 3003:3000
 ```
 -------------------------------------------------------------
 Windows-side Operations:
 ```text
-13. ssh -N -L 8082:127.0.0.1:8082 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 8082 to port 8082 on the remote server via PowerShell.
+12. ssh -N -L 8082:127.0.0.1:8082 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 8082 to port 8082 on the remote server via PowerShell.
 
-14. http://localhost:8082                                      # Access via a browser.
+13. http://localhost:8082                                      # Access via a browser.
 ```
 -------------------------------------------------------------
 ```text
-15. k3d cluster stop
+14. k3d cluster stop
 ```
