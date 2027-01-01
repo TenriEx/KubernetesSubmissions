@@ -5,7 +5,7 @@
 Unless otherwise stated, all exercises use RHEL-10 and Python as the test system and programming language respectively.
 
 ### Chapter 1
-As this is an explanatory chapter, there are no exercises.
+As this is an explanatory chapter, it does not provide any exercises.
 
 ### Chapter 2
 
