@@ -26,20 +26,22 @@ Linux-side Operations:
 
 8. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/the_project/todo_app_v4.0/manifests/nodeport_service.yaml
 
-9. kubectl get pods  
+9. kubectl get services
 
-10. kubectl logs -f <pods-name> 
+10. kubectl get pods  
 
-11. kubectl port-forward <pods-name> 3003:3000
+11. kubectl logs -f <pods-name> 
+
+12. kubectl port-forward <pods-name> 3003:3000
 ```
 -------------------------------------------------------------
 Windows-side Operations:
 ```text
-12. ssh -N -L 3003:127.0.0.1:3003 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 3003 to port 3003 on the remote server via PowerShell.
+13. ssh -N -L 3003:127.0.0.1:3003 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 3003 to port 3003 on the remote server via PowerShell.
 
-13. http://localhost:3003                                      # Access via a browser.
+14. http://localhost:3003                                      # Access via a browser.
 ```
 -------------------------------------------------------------
 ```text
-14. k3d cluster stop
+15. k3d cluster stop
 ```
