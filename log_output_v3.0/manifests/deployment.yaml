@@ -14,5 +14,10 @@ spec:
     spec:
       containers:
         - name: log-output
-          image: log_output:v2
+          image: log_output:v3
           imagePullPolicy: IfNotPresent
+          env:
+            - name: PORT
+              value: "3000"
+          ports:
+            - containerPort: 3000
