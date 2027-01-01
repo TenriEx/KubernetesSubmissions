@@ -5,6 +5,9 @@ Programming Language: Python
 
 
 The program was tested using the following steps:
+-------------------------------------------------------------
+
+Linux-side Operations:
 
 1. Built using the Python
 
