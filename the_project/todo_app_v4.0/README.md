@@ -1,4 +1,4 @@
-## Todo v3.0 app
+## Todo v4.0 app
 
 Test OS: RHEL-10 (Linux)  
 Programming Language: Python  
@@ -12,32 +12,34 @@ Linux-side Operations:
 
 1. Built using the Python  
 ```text
-2. k3d cluster create todo_app_v3.0 -a 2
+2. k3d cluster create todo_app_v4.0 --port 8082:30080@agent:0 -p 8081:80@loadbalancer --agents 2
 
 3. k3d cluster list 
 
 4. k3d cluster start  
 
-5. docker build -t todo_app:v3 "https://github.com/TenriEx/KubernetesSubmissions.git#main:the_project/todo_app_v3.0"  
+5. docker build -t todo_app:v4 "https://github.com/TenriEx/KubernetesSubmissions.git#main:the_project/todo_app_v4.0"  
 
-6. k3d image import todo_app:v3 -c todo_app_v3.0
+6. k3d image import todo_app:v4 -c todo_app_v4.0
 
-7. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/the_project/todo_app_v3.0/manifests/deployment.yaml 
+7. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/the_project/todo_app_v4.0/manifests/deployment.yaml 
 
-8. kubectl get pods  
+8. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/the_project/todo_app_v4.0/manifests/nodeport_service.yaml
 
-9. kubectl logs -f <pods-name> 
+9. kubectl get pods  
 
-10. kubectl port-forward <pods-name> 3003:3000
+10. kubectl logs -f <pods-name> 
+
+11. kubectl port-forward <pods-name> 3003:3000
 ```
 -------------------------------------------------------------
 Windows-side Operations:
 ```text
-11. ssh -N -L 3003:127.0.0.1:3003 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 3003 to port 3003 on the remote server via PowerShell.
+12. ssh -N -L 3003:127.0.0.1:3003 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 3003 to port 3003 on the remote server via PowerShell.
 
-12. http://localhost:3003                                      # Access via a browser.
+13. http://localhost:3003                                      # Access via a browser.
 ```
 -------------------------------------------------------------
 ```text
-13. k3d cluster stop
+14. k3d cluster stop
 ```
