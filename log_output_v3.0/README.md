@@ -25,9 +25,24 @@ Linux-side Operations:
 
 7. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/log_output_v3.0/manifests/deployment.yaml
 
-8. kubectl get pods  
+8. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/log_output_v3.0/manifests/service.yaml
 
-9. kubectl logs -f  `<pods-name>`  
+9. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/log_output_v3.0/manifests/ingress.yaml
 
-10. k3d cluster stop
+10. kubectl get svc,ing
+
+11. kubectl get pods  
+
+12. kubectl logs -f <pods-name> 
+```
+-------------------------------------------------------------
+Windows-side Operations:
+```text
+13. ssh -N -L 8081:127.0.0.1:8081 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 8081 to port 8081 on the remote server via PowerShell.
+
+14. http://localhost:8081/                                     # Access via a browser.
+```
+-------------------------------------------------------------
+```text
+15. k3d cluster stop
 ```
