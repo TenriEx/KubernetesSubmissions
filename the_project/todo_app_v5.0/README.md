@@ -30,19 +30,19 @@ Linux-side Operations:
 
 10. kubectl get svc,ing
 
-10. kubectl get pods  
+11. kubectl get pods  
 
-11. kubectl logs -f <pods-name> 
+12. kubectl logs -f <pods-name> 
 
 ```
 -------------------------------------------------------------
 Windows-side Operations:
 ```text
-12. ssh -N -L 8081:127.0.0.1:8081 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 8081 to port 8081 on the remote server via PowerShell.
+13. ssh -N -L 8081:127.0.0.1:8081 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 8081 to port 8081 on the remote server via PowerShell.
 
-13. http://localhost:8081/                                     # Access via a browser.
+14. http://localhost:8081/                                     # Access via a browser.
 ```
 -------------------------------------------------------------
 ```text
-14. k3d cluster stop
+15. k3d cluster stop
 ```
