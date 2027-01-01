@@ -13,7 +13,7 @@ Linux-side Operations:
 1. Built using the Python
 
 ```text
-2. k3d cluster create log_output_v3 -a 2 
+2. k3d cluster create log_output_v3.0 --port 8082:30080@agent:0 -p 8081:80@loadbalancer --agents 2
 
 3. k3d cluster list 
 
@@ -21,7 +21,7 @@ Linux-side Operations:
 
 5. docker build -t log_output:v3 "https://github.com/TenriEx/KubernetesSubmissions.git#main:log_output_v3.0"  
 
-6. k3d image import log_output:v3 -c log_output_v3
+6. k3d image import log_output:v3 -c log_output_v3.0
 
 7. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/log_output_v3.0/manifests/deployment.yaml
 
