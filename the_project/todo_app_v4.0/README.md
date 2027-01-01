@@ -37,9 +37,9 @@ Linux-side Operations:
 -------------------------------------------------------------
 Windows-side Operations:
 ```text
-13. ssh -N -L 3003:127.0.0.1:3003 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 3003 to port 3003 on the remote server via PowerShell.
+13. ssh -N -L 8082:127.0.0.1:8082 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 8082 to port 8082 on the remote server via PowerShell.
 
-14. http://localhost:3003                                      # Access via a browser.
+14. http://localhost:8082                                      # Access via a browser.
 ```
 -------------------------------------------------------------
 ```text
