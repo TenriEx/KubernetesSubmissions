@@ -13,7 +13,7 @@ Linux-side Operations:
 1. Built using the Python
 
 ```text
-2. k3d cluster create log_output_v3.0 --port 8082:30080@agent:0 -p 8081:80@loadbalancer --agents 2
+2. k3d cluster create ping_pong_v1.0 --port 8082:30080@agent:0 -p 8081:80@loadbalancer --agents 2
 
 3. k3d cluster list 
 
@@ -23,7 +23,7 @@ Linux-side Operations:
 
 6. docker build -t ping_pong:v1 "https://github.com/TenriEx/KubernetesSubmissions.git#main:ping_pong/ping_pong_v1.0/ping_pong"
 
-7. k3d image import log_output:v3 ping_pong:v1 -c log_output_v3.0
+7. k3d image import log_output:v3 ping_pong:v1 -c ping_pong_v1.0
 
 8. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/ping_pong/ping_pong_v1.0/manifests/log-output-deployment.yaml
 
