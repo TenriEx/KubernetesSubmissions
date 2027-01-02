@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: ping-pong
-          image: ping-pong:v1
+          image: ping_pong:v1
           imagePullPolicy: IfNotPresent
           env:
             - name: PORT
