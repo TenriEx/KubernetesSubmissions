@@ -1,0 +1,48 @@
+## Log output v3.0 app
+
+Test OS: RHEL-10 (Linux)  
+Programming Language: Python  
+
+
+The program was tested using the following steps:
+
+-------------------------------------------------------------
+
+Linux-side Operations:
+
+1. Built using the Python
+
+```text
+2. k3d cluster create log_output_v3.0 --port 8082:30080@agent:0 -p 8081:80@loadbalancer --agents 2
+
+3. k3d cluster list 
+
+4. k3d cluster start  
+
+5. docker build -t log_output:v3 "https://github.com/TenriEx/KubernetesSubmissions.git#main:log_output_v3.0"  
+
+6. k3d image import log_output:v3 -c log_output_v3.0
+
+7. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/log_output_v3.0/manifests/deployment.yaml
+
+8. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/log_output_v3.0/manifests/service.yaml
+
+9. kubectl apply -f https://raw.githubusercontent.com/TenriEx/KubernetesSubmissions/main/log_output_v3.0/manifests/ingress.yaml
+
+10. kubectl get svc,ing
+
+11. kubectl get pods  
+
+12. kubectl logs -f <pods-name> 
+```
+-------------------------------------------------------------
+Windows-side Operations:
+```text
+13. ssh -N -L 8081:127.0.0.1:8081 <username>@<server-ip>       # Establish an SSH tunnel to forward local port 8081 to port 8081 on the remote server via PowerShell.
+
+14. http://localhost:8081/                                     # Access via a browser.
+```
+-------------------------------------------------------------
+```text
+15. k3d cluster stop
+```
